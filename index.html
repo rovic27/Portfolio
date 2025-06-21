@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>France Rovic M. Percol - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6',
+                        secondary: '#6B7280',
+                        dark: '#1F2937',
+                        darker: '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body class="bg-gray-100 text-gray-800 dark:bg-darker dark:text-gray-200 transition-colors duration-300">
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white dark:bg-dark shadow-md">
+        <div class="container mx-auto px-4 py-4 flex items-center">
+
+            <!-- Left: Logo -->
+            <h1 class="text-2xl font-bold text-primary font-serif">FRANCE ROVIC M. PERCOL</h1>
+
+            <!-- Middle: Navigation (pushed to the right) -->
+            <nav class="hidden md:block ml-auto">
+                <ul class="flex space-x-8">
+                    <li><a href="#about" class="hover:text-primary transition">About</a></li>
+                    <li><a href="#education" class="hover:text-primary transition">Education</a></li>
+                    <li><a href="#skills" class="hover:text-primary transition">Skills</a></li>
+                    <li><a href="#experience" class="hover:text-primary transition">Experience</a></li>
+                    <li><a href="#contact" class="hover:text-primary transition">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Right: Theme toggle & mobile menu -->
+            <div class="flex items-center space-x-4 ml-4">
+                <!-- Toggle Switch Button -->
+                <label for="theme-toggle" class="relative inline-flex items-center cursor-pointer">
+                    <input type="checkbox" id="theme-toggle" class="sr-only peer">
+                    <div
+                        class="w-12 h-6 bg-gray-300 dark:bg-gray-600 rounded-full peer peer-focus:ring-2 peer-focus:ring-primary dark:peer-focus:ring-primary transition-all duration-300">
+                    </div>
+                    <div
+                        class="absolute left-0.5 top-0.5 bg-white w-5 h-5 rounded-full flex items-center justify-center text-yellow-500 dark:text-gray-600 transition-all duration-300 peer-checked:translate-x-full">
+                        <i class="fas fa-moon peer-checked:hidden"></i>
+                        <i class="fas fa-sun hidden peer-checked:inline"></i>
+                    </div>
+                </label>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden p-2">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-dark px-4 py-2">
+            <ul class="space-y-2">
+                <li><a href="#about" class="block hover:text-primary transition">About</a></li>
+                <li><a href="#education" class="block hover:text-primary transition">Education</a></li>
+                <li><a href="#skills" class="block hover:text-primary transition">Skills</a></li>
+                <li><a href="#experience" class="block hover:text-primary transition">Experience</a></li>
+                <li><a href="#contact" class="block hover:text-primary transition">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section
+        class="py-12 bg-gradient-to-r from-blue-500 to-indigo-600 dark:from-blue-700 dark:to-indigo-800 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Welcome to My Portfolio <h1>
+                <p class="text-xl mb-8">BSIT Graduate | Web Developer | IT Professional</p>
+                <div class="flex justify-center space-x-4">
+                    <a href="#contact"
+                        class="bg-white text-primary px-6 py-3 rounded-lg font-medium hover:bg-opacity-90 transition">Contact
+                        Me</a>
+                    <a href="#about"
+                        class="border-2 border-white px-6 py-3 rounded-lg font-medium hover:bg-white hover:text-primary transition">Learn
+                        More</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Social Media Icons -->
+        <div class="flex justify-center space-x-6 text-xl mt-4">
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/francerovic.percol" target="_blank"
+                class="text-[#d8dfec] dark:text-white hover:text-primary dark:hover:text-primary transition-transform hover:scale-110">
+                <i class="fab fa-facebook"></i>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/france_rovic/" target="_blank" class="text-[#d8dfec]  hover:text-primary dark:hover:text-primary
+              dark:text-white dark:bg-none hover:scale-110 transition-transform">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <!-- Telegram -->
+            <a href="http://t.me/francerovic27" target="_blank"
+                class="text-[#e4edf7] dark:text-white hover:text-primary dark:hover:text-primary transition-transform hover:scale-110">
+                <i class="fab fa-telegram"></i>
+            </a>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-100 dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-extrabold mb-12 text-center text-primary text-gray-900 dark:text-white">About Me
+            </h2>
+            <div class="flex flex-col md:flex-row items-center gap-10">
+
+                <!-- Profile Photo -->
+                <div class="md:w-1/3 flex justify-center">
+                    <div
+                        class="w-64 h-64 rounded-full overflow-hidden border-4 border-primary shadow-lg bg-gradient-to-br from-blue-400 to-indigo-500 dark:from-blue-600 dark:to-indigo-700">
+                        <img src="profile.png" alt="Profile Photo"
+                            class="w-full h-full object-cover object-center scale-110">
+                    </div>
+                </div>
+
+
+
+                <!-- Info Card -->
+                <div class="md:w-2/3">
+                    <div
+                        class="bg-white dark:bg-dark p-8 rounded-xl shadow-xl hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-700">
+
+                        <div class="mb-6 flex items-center space-x-3">
+                            <i class="fas fa-id-card text-primary text-2xl"></i>
+                            <h3 class="text-2xl font-bold text-gray-800 dark:text-white">Personal Information</h3>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-700 dark:text-gray-300">
+                            <div>
+                                <p><span class="font-semibold">Name:</span> France Rovic M. Percol</p>
+                                <p><span class="font-semibold">Date of Birth:</span> March 27, 2001</p>
+                                <p><span class="font-semibold">Age:</span> 24</p>
+                            </div>
+                            <div>
+                                <p><span class="font-semibold">Place of Birth:</span> Lucena City</p>
+                                <p><span class="font-semibold">Religion:</span> Roman Catholic</p>
+                                <p><span class="font-semibold">Civil Status:</span> Single</p>
+                            </div>
+                        </div>
+
+                        <div class="mt-8">
+                            <h4 class="text-xl font-semibold mb-2 text-primary">Career Objective</h4>
+                            <p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                                To acquire valuable knowledge and skills to secure a responsible career opportunity
+                                to
+                                fully utilize my training and skills, while making a significant contribution to the
+                                success of the company and to cultivate my humble knowledge to expand the service
+                                that I
+                                can offer in the company and the opportunity to work with a team.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education" class="py-16 bg-gray-50 dark:bg-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-12 text-center text-primary text-gray-900 dark:text-white">Education</h2>
+            <div class="max-w-4xl mx-auto relative">
+
+                <!-- Vertical timeline line -->
+                <div class="absolute left-2 top-0 h-full border-l-4 border-blue-500 dark:border-blue-400"></div>
+
+                <div class="space-y-10 pl-12">
+                    <!-- Education Item -->
+                    <div
+                        class="relative bg-white dark:bg-dark p-6 rounded-lg shadow-md hover:shadow-xl transition-transform transform hover:scale-105 duration-300 border border-gray-200 dark:border-gray-700">
+                        <!-- Bullet -->
+                        <div
+                            class="absolute -left-7 top-6 flex items-center justify-center w-6 h-6 bg-blue-500 dark:bg-blue-400 rounded-full shadow-md ring-4 ring-white dark:ring-dark">
+                            <i class="fas fa-graduation-cap text-white text-xs"></i>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+                            <h3 class="text-xl font-semibold text-gray-800 dark:text-white">Dalubhasaan ng Lungsod ng
+                                Lucena (BSIT)</h3>
+                            <span class="text-primary font-medium">2020 - 2024</span>
+                        </div>
+                        <p class="text-sm text-gray-500 dark:text-gray-400 mb-4 border-b pb-2">TERTIARY</p>
+                        <div>
+                            <p class="font-medium text-gray-700 dark:text-gray-300">ACADEMIC AFFILIATION:</p>
+                            <p class="text-gray-600 dark:text-gray-400">DLL IT Paradigm Organization - Secretary
+                                (2023–2024)</p>
+                        </div>
+                    </div>
+
+                    <!-- Education Item -->
+                    <div
+                        class="relative bg-white dark:bg-dark p-6 rounded-lg shadow-md hover:shadow-xl transition-transform transform hover:scale-105 duration-300 border border-gray-200 dark:border-gray-700">
+                        <div
+                            class="absolute -left-7 top-6 flex items-center justify-center w-6 h-6 bg-indigo-500 dark:bg-indigo-400 rounded-full shadow-md ring-4 ring-white dark:ring-dark">
+                            <i class="fas fa-university text-white text-xs"></i>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+                            <h3 class="text-xl font-semibold text-gray-800 dark:text-white">Manuel S. Enverga University
+                                Foundation (STEM)</h3>
+                            <span class="text-primary font-medium">2018 - 2020</span>
+                        </div>
+                        <p class="text-sm text-gray-500 dark:text-gray-400 border-b pb-2">SENIOR HIGH SCHOOL</p>
+                    </div>
+
+                    <!-- Education Item -->
+                    <div
+                        class="relative bg-white dark:bg-dark p-6 rounded-lg shadow-md hover:shadow-xl transition-transform transform hover:scale-105 duration-300 border border-gray-200 dark:border-gray-700">
+                        <div
+                            class="absolute -left-7 top-6 flex items-center justify-center w-6 h-6 bg-green-500 dark:bg-green-400 rounded-full shadow-md ring-4 ring-white dark:ring-dark">
+                            <i class="fas fa-school text-white text-xs"></i>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+                            <h3 class="text-xl font-semibold text-gray-800 dark:text-white">Quezon National High School
+                            </h3>
+                            <span class="text-primary font-medium">2014 - 2018</span>
+                        </div>
+                        <p class="text-sm text-gray-500 dark:text-gray-400 border-b pb-2">SECONDARY</p>
+                    </div>
+
+                    <!-- Education Item -->
+                    <div
+                        class="relative bg-white dark:bg-dark p-6 rounded-lg shadow-md hover:shadow-xl transition-transform transform hover:scale-105 duration-300 border border-gray-200 dark:border-gray-700">
+                        <div
+                            class="absolute -left-7 top-6 flex items-center justify-center w-6 h-6 bg-yellow-500 dark:bg-yellow-400 rounded-full shadow-md ring-4 ring-white dark:ring-dark">
+                            <i class="fas fa-book text-white text-xs"></i>
+                        </div>
+
+                        <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+                            <h3 class="text-xl font-semibold text-gray-800 dark:text-white">Lucena East 7 Elementary
+                                School</h3>
+                            <span class="text-primary font-medium">2008 - 2014</span>
+                        </div>
+                        <p class="text-sm text-gray-500 dark:text-gray-400 border-b pb-2">PRIMARY</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50 dark:bg-gray-900">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-extrabold mb-12 text-center text-primary text-gray-900 dark:text-white">Skills</h2>
+            <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Technical Skills -->
+                <div
+                    class="bg-white dark:bg-dark p-8 rounded-xl shadow-lg hover:shadow-2xl transform hover:scale-105 duration-300 border-l-4 border-primary">
+                    <h3 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white flex items-center">
+                        <i class="fas fa-laptop-code text-primary mr-2"></i> Technical Skills
+                    </h3>
+
+                    <!-- Programming Languages -->
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-lg mb-2 text-gray-700 dark:text-gray-300">Programming Languages
+                        </h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-center">
+                                <i class="fab fa-html5 text-orange-500 w-5 mr-3"></i> HTML
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fab fa-css3-alt text-blue-500 w-5 mr-3"></i> CSS
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fab fa-js text-yellow-400 w-5 mr-3"></i> JavaScript (Basic)
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fab fa-php text-indigo-600 w-5 mr-3"></i> PHP (Basic)
+                            </li>
+                            <li class="flex items-center">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg"
+                                    alt="Tailwind CSS" class="w-5 h-5 mr-3"> Tailwind CSS (Basic)
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-lg mb-2 text-gray-700 dark:text-gray-300">Tools & Technologies
+                        </h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-center">
+                                <i class="fas fa-database text-green-500 w-5 mr-3"></i> Data Entry
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-tools text-gray-500 w-5 mr-3"></i> Software/Hardware Troubleshooting
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-desktop text-purple-500 w-5 mr-3"></i> Computer Literacy
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-camera text-pink-500 w-5 mr-3"></i> Photo Editing
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Productivity & Soft Skills -->
+                <div
+                    class="bg-white dark:bg-dark p-8 rounded-xl shadow-lg hover:shadow-2xl transform hover:scale-105 duration-300 border-l-4 border-primary">
+                    <h3 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white flex items-center">
+                        <i class="fas fa-user-cog text-primary mr-2"></i> Productivity & Soft Skills
+                    </h3>
+
+                    <!-- Productivity Tools -->
+                    <div class="mb-4">
+                        <h4 class="font-semibold text-lg mb-2 text-gray-700 dark:text-gray-300">Productivity Tools</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-center">
+                                <i class="fas fa-file-word text-blue-600 w-5 mr-3"></i> Microsoft Word
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-file-powerpoint text-red-500 w-5 mr-3"></i> Microsoft PowerPoint
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-file-excel text-green-600 w-5 mr-3"></i> Microsoft Excel
+                            </li>
+                            <li class="flex items-center">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Canva_icon_2021.svg"
+                                    alt="Canva" class="w-5 h-5 mr-3"> Canva
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div>
+                        <h4 class="font-semibold text-lg mb-2 text-gray-700 dark:text-gray-300">Soft Skills</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-center">
+                                <i class="fas fa-lightbulb text-yellow-400 w-5 mr-3"></i> Problem Solving
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-comments text-blue-400 w-5 mr-3"></i> Strong Communication
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-smile text-green-400 w-5 mr-3"></i> Positive Attitude
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-hands-helping text-indigo-400 w-5 mr-3"></i> Flexibility & Integrity
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-gradient-to-br from-gray-100 to-white dark:from-gray-900 dark:to-gray-800">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-12 text-center text-primary text-gray-900 dark:text-white">Experience</h2>
+            <div class="max-w-4xl mx-auto space-y-8">
+
+                <!-- Experience Card -->
+                <div
+                    class="relative border-l-4 border-blue-500 bg-white dark:bg-dark p-6 pl-12 rounded-lg shadow-md transform transition duration-300 hover:scale-105 hover:shadow-xl">
+                    <div
+                        class="absolute left-2 top-6 bg-blue-500 text-white w-8 h-8 flex items-center justify-center rounded-full shadow">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 dark:text-white mb-1">Government Internship Program /
+                        Data Encoder</h3>
+                    <span class="text-sm text-primary font-medium">3 months</span>
+                    <p class="mt-2 text-gray-600 dark:text-gray-400">
+                        Participated in a government-led internship focused on accurate data entry and digital file
+                        management.
+                    </p>
+                </div>
+
+                <!-- Experience Card -->
+                <div
+                    class="relative border-l-4 border-green-500 bg-white dark:bg-dark p-6 pl-12 rounded-lg shadow-md transform transition duration-300 hover:scale-105 hover:shadow-xl">
+                    <div
+                        class="absolute left-2 top-6 bg-green-500 text-white w-8 h-8 flex items-center justify-center rounded-full shadow">
+                        <i class="fas fa-user-cog"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 dark:text-white mb-1">Admin Aide / Data Entry at
+                        Lucena City Health Office</h3>
+                    <span class="text-sm text-primary font-medium">8 months present</span>
+                    <p class="mt-2 text-gray-600 dark:text-gray-400">
+                        Responsible for entering and managing patient data, assisting with office tasks, and supporting
+                        the health records team.
+                    </p>
+                </div>
+
+                <!-- Experience Card -->
+                <div
+                    class="relative border-l-4 border-indigo-500 bg-white dark:bg-dark p-6 pl-12 rounded-lg shadow-md transform transition duration-300 hover:scale-105 hover:shadow-xl">
+                    <div
+                        class="absolute left-2 top-6 bg-indigo-500 text-white w-8 h-8 flex items-center justify-center rounded-full shadow">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 dark:text-white mb-1">Intern at Lucena Philippine
+                        National Police / Office Staff</h3>
+                    <span class="text-sm text-primary font-medium">3 months</span>
+                    <p class="mt-2 text-gray-600 dark:text-gray-400">
+                        Assisted with administrative work, document filing, and front desk responsibilities during the
+                        internship.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-12 text-center text-primary text-gray-900 dark:text-white">Contact Me</h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-white dark:bg-dark p-6 rounded-lg shadow-xl hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-700">
+                        <h3 class="text-xl font-semibold mb-4">Get in Touch</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-envelope text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-medium">Email</h4>
+                                    <a href="mailto:francepercol17@gmail.com"
+                                        class="text-gray-600 dark:text-gray-400 hover:text-primary transition">francepercol17@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-phone text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-medium">Phone</h4>
+                                    <a href="tel:09851259964"
+                                        class="text-gray-600 dark:text-gray-400 hover:text-primary transition">09851259964</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <h4 class="font-medium">Address</h4>
+                                    <p class="text-gray-600 dark:text-gray-400">Brgy.10 Lucena City</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white dark:bg-dark p-6 rounded-lg shadow-xl hover:shadow-2xl transition-shadow duration-300 border border-gray-200 dark:border-gray-700">
+                        <h3 class="text-xl font-semibold mb-4">Character References</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <h4 class="font-medium">Mrs. Darrel Ann Stephany Fontanilla</h4>
+                                <p class="text-gray-600 dark:text-gray-400">DLL BSIT PROFESSOR</p>
+                            </div>
+                            <div>
+                                <h4 class="font-medium">Mr. Nino Jayson Regio</h4>
+                                <p class="text-gray-600 dark:text-gray-400">DLL BSIT PROFESSOR</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 France Rovic M. Percol. All rights reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="hover:text-primary transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-primary transition"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="hover:text-primary transition"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="hover:text-primary transition"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Theme Toggle Logic
+        const themeToggle = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+
+        // Set theme on load
+        const savedTheme = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+            html.classList.add('dark');
+        }
+
+        // Toggle theme
+        themeToggle.addEventListener('click', () => {
+            html.classList.toggle('dark');
+            localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
